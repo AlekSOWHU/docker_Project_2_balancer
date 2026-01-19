@@ -1,0 +1,12 @@
+# Ignore the database save folder
+my_db_data/
+
+# Ignore the logs folder
+project_logs/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore VS Code settings (optional)
+.vscode/
